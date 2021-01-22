@@ -21,5 +21,5 @@
 </details>
 
 <details open>
-<summary><b>[[FrontEnd Routes]]</b></summary>
+<summary><b>[[Frontend Routes]]</b></summary>
 </details>
