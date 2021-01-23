@@ -2,13 +2,45 @@
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
+* Will the user enter a username and an email to signup?
+    * Both a username and email will be required
+* Will we confirm their password during signup?
+    * Yes
+* What routes should we use for signup?
+    * None, the signup form will be a modal that pops up when called upon
+* Where should the user be redirected after signup?
+    * The user will be redirected to the main Drinks page, where they can browse the selection of drinks available.
+* Will we allow OAuth authentication via a third party?
+    * Not yet
+* What happens if the user with the username or email already exists?
+    * The form will render the error upon submission.
+* What happens if the user enters the wrong password confirmation?
+    * The form will render the error upon submission.
+
 ### Acceptance Criteria
+
+1. **Given** that I'm a user who has not signed up yet and 
+    * **When** I click on the `Register` button in the NavBar
+    * **Then** there will be a form that pops up with an email, username, and password field with a "Register" button to submit the form.
+2. **Given** that I'm a user trying to make an account,
+    * **When** I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Register" button
+    * **Then** at the top of the form, I will see a message `User with that username already exists` or `User with that email already exists`.
+3. **Given** that I'm a user trying to make an account,
+    * **When** I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Register" button,
+    * **Then** at the top of the form, I will see a message `Password must be at least 6 characters long.`
+4. **Given** that I'm a user trying to make an account,
+    * **When** I try to fill out the form with a valid email, username, and password and press Enter or press the "Register" button,
+    * **Then** I will be redirected to the main Drinks page at `/drinks`
+5. **Given** that I'm a user that just signed up
+    * **When** I refresh the homepage at the `/drinks` route
+    * **Then** I will still be logged in
 
 ## Login
 ### As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 ### Questions
 
-* Will the 
+* Will the user use a username or email address to log in?
+    * User can use either their username or email address to log in.
 
 ### Acceptance Criteria
 
