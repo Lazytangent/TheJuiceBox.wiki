@@ -68,7 +68,7 @@
 
 <details open>
 <summary><b>[[API Documentation]]</b></summary>
-
+<br />
 <details close>
 <summary><b><a href="https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#session-routes">Session Routes</a></b></summary>
 
