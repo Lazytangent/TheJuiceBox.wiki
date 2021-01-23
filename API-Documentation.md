@@ -2,18 +2,62 @@ The Juice Box's API is organized around ReST. Our API has predictable resource o
 
 API routes are not user-facing and should only be used by developers.
 
-## `GET /api/session`
+## Session Routes
+
+### `GET /api/session`
 
 Returns the user object found on the request that matched the token on the request, if any.
 
-## `POST /api/session`
+### `POST /api/session`
 
 Returns the user object that has matching credentials to the credentials sent to the server, if any.
 
-## `DELETE /api/session`
+### `DELETE /api/session`
 
 Returns a message of `'success'` upon clearing the authentication token.
 
-## `POST /api/users`
+### `POST /api/users`
 
 Returns the user object if the credentials sent met the requirements and the server was able to create the new account.
+
+### `POST /api/demo`
+
+Returns the demo user object
+
+## Drinks Routes
+
+### `GET /api/drinks`
+
+Returns all the drinks
+
+### `POST /api/drinks`
+
+Returns the new drink object
+
+### `GET /api/drinks/:drinkId`
+
+Returns the drink object matching the specified id with its related reviews
+
+### `PUT /api/drinks/:drinkId`
+
+Returns the updated drink object matching the specified id
+
+### `DELETE /api/drinks/:drinkId`
+
+Returns a message of `'success'` upon successful deletion of the drink object and its related reviews
+
+## Drink Review Routes
+
+### `POST /api/drinks/:drinkId/reviews`
+
+Returns the new review object if it passes validation
+
+### `PUT /api/drinks/:drinkId/reviews/:reviewId`
+
+Returns the updated review object if it passes validation
+
+### `DELETE /api/drinks/:drinkId/reviews/:reviewId`
+
+Returns a message of `'success'` if the review was deleted successfully
+
+## Bonus: Venue and Venue Review Routes
