@@ -40,8 +40,8 @@
 * [Update a Drink Review]
 * [Delete a Drink Review]
 
-<details open>
-<summary><b>[Bonus](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#bonus)</b></summary>
+<details close>
+<summary><b><a href="https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#bonus">Bonus</a></b></summary>
 
 * [See all Venues]
 * [Check In at a Venue]
