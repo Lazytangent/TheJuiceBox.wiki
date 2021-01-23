@@ -30,17 +30,6 @@ Column Name | Data Type | Details
 * Sequelize `belongsToMany` `Users` through `DrinkReviews` association
 * Sequelize `belongsToMany` `Venues` through `VenuesDrinks` association
 
-## `Venues`
-
-Column Name | Data Type | Details
------------ | --------- | -------
-`id` | integer | not null, primary key
-`name` | string | not null
-`location` | string | not null
-
-* Sequelize `belongsToMany` `Users` through `CheckIns` association
-* Sequelize `belongsToMany` `Drinks` through `VenuesDrinks` association
-
 ## `DrinkReviews`
 
 Column Name | Data Type | Details
@@ -52,6 +41,17 @@ Column Name | Data Type | Details
 
 * `userId` references `Users` table
 * `drinkId` references `Drinks` table
+
+## `Venues`
+
+Column Name | Data Type | Details
+----------- | --------- | -------
+`id` | integer | not null, primary key
+`name` | string | not null
+`location` | string | not null
+
+* Sequelize `belongsToMany` `Users` through `CheckIns` association
+* Sequelize `belongsToMany` `Drinks` through `VenuesDrinks` association
 
 ## `CheckIns`
 

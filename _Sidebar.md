@@ -27,35 +27,43 @@
 <details open>
 <summary><b>[[User Stories]]</b></summary>
 
-* [Register]
-* [Login]
-* [Logout]
-* [Demo User]
-* [See All Drinks]
-* [Create a Drink]
-* [Delete a Drink]
-* [Update a Drink]
-* [Create a Review for a Drink]
-* [See all Reviews for a Drink]
-* [Update a Drink Review]
-* [Delete a Drink Review]
+* [Register](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#register)
+* [Login](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#login)
+* [Logout](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#logout)
+* [Demo User](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#demo-user)
+* [See All Drinks](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#see-all-drinks)
+* [Create a Drink](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#create-a-drink)
+* [Delete a Drink](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#delete-a-drink)
+* [Update a Drink](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#update-a-drink)
+* [Create a Review for a Drink](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#create-a-review-for-a-drink)
+* [See all Reviews for a Drink](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#see-all-reviews-for-a-drink)
+* [Update a Drink Review](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#update-one-of-your-reviews-for-a-drink)
+* [Delete a Drink Review](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#delete-one-of-your-reviews-for-a-drink)
 
 <details close>
-<summary><b><a href="https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#bonus">Bonus</a></b></summary>
+<summary><b><a href="https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#bonus">Bonus User Stories</a></b></summary>
 
-* [See all Venues]
-* [Check In at a Venue]
-* [Create a Review for a Venue]
-* [See all Reviews for a Venue]
-* [Update a Venue Review]
-* [Delete a Venue Review]
+* [See all Venues](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#see-all-venues)
+* [Check In at a Venue](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#check-in-at-a-venue)
+* [Create a Review for a Venue](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#create-a-review-for-a-venue)
+* [See all Reviews for a Venue](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#see-all-reviews-for-a-venue)
+* [Update a Venue Review](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#update-one-of-your-reviews-for-a-venue)
+* [Delete a Venue Review](https://github.com/Lazytangent/TheJuiceBox/wiki/User-Stories#delete-one-of-your-reviews-for-a-venue)
 
 </details>
-
 </details>
 
 <details open>
 <summary><b>[[Database Schema]]</b></summary>
+
+* [Users]
+* [Drinks]
+* [DrinkReviews]
+* [Venues]
+* [CheckIns]
+* [VenueReviews]
+* [VenuesDrinks]
+
 </details>
 
 <details open>
