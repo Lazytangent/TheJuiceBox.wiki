@@ -206,22 +206,57 @@
 2. **Given** that I am a logged in user
     * **When** I click the "Add a Review" button on a drink's detail page
     * **Then** I will see an input field that lets me type out my review and a button to submit my review
-3. **Given
+3. **Given** that I am a logged in user
+    * **When** I submit my review
+    * **Then** I will see my review on drink's detail page
 
 ## See all Reviews for a Drink
 ### As a logged in user, I want to be able to see all the reviews for a drink, so that I can know what others think about it.
 ### Questions
+
+* Where will all the reviews be shown for a specific drink?
+    * On that drink's detail page
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I navigate to a drink's detail page
+    * **Then** I will be able to see all the reviews left on the drink's page
 
 ## Update one of your Reviews for a Drink
 ### As a logged in user, I want to be able to update one of my reviews for a drink, so that I can make it a better review.
 ### Questions
+
+* How will a user be able to update one of their reviews on a drink?
+    * There will be an "Edit" button next to a review that they wrote that will render a form so that they can edit in place
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I am on a drink's detail page where I have left a review
+    * **Then** I will see an "Edit Review" button next to each of my reviews on this drink
+2. **Given** that I am a logged in user
+    * **When** I click on the "Edit Review" button
+    * **Then** I will see a form with the fields pre-filled based on my previous review
+3. **Given** that I am a logged in user
+    * **When** I submit my edit of my review
+    * **Then** I will see my new review in place of my old review with an `(edited)` by the new timestamp.
 
 ## Delete one of your Reviews for a Drink
 ### As a logged in user, I want to be able to delete one of my reviews, so that I can remove an old review that I've changed my opinion on.
 ### Questions
+
+* How will a user be able to delete one of their reviews of a drink?
+    * The user will see a "Delete" button next to their reviews.
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I am on a drink's detail page where I have left a review
+    * **Then** I will see a "Delete Review" button next to my reviews
+2. **Given** that I am a logged in user
+    * **When** I click on a "Delete Review" button
+    * **Then** I will see the drink's detail page with a message at the top notifying me that I have successfully deleted my review
 
 ---
 
@@ -230,29 +265,114 @@
 ## See All Venues
 ### As a logged in user, I want to be able to see all the possible venues, so that I can choose one to go visit.
 ### Questions
+
+* Where will a user be able to browse the venues?
+    * On the `/venues` route
+* Where will a user be able to see the details of a specific venue?
+    * On that venues `/venues/:venueId` route
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I navigate to the `/venues` route
+    * **Then** I will see all the possible venues listed
+2. **Given** that I am a logged in user
+    * **When** I click on a venue
+    * **Then** I will see that venue's detail page
 
 ## Check In at a Venue
 ### As a logged in user, I want to be able to check in at a venue, so that I can share my experience.
 ### Questions
+
+* Where will a user be able to check in at a venue?
+    * On both the `/venues` route and the `/venues/:venueId` route for the specific venue
+* Will a user be able to delete one of their check ins?
+    * They will, but there will be a pop-up that makes them confirm that they are also willing to delete all of their reviews for that check in.
+* How often should a user be able to check in at a venue?
+    * The button for checking in will only become available after an hour past the most recent check in.
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I click on the "Check In" button on the `/venues` route or the venue's detail page
+    * **Then** I should be marked as checked in and the "Check In" button should become disabled and say "Checked In"
+2. **Given** that I am a logged in user
+    * **When** I am on any profile page
+    * **Then** I should be able to see all of that user's check ins
+3. **Given** that I am a logged in user
+    * **When** I am on my profile page
+    * **Then** I should be able to edit my check-in time
+4. **Given** that I am a logged in user
+    * **When** I am on my profile page
+    * **Then** I should be able to delete a check in
 
 ## Create a Review for a Venue
 ### As a logged in user who has checked in at a venue, I want to be able to create a review for said venue, so that I can share my opinion of it.
 ### Questions
+
+* Where will a user be able to create a review for a venue?
+    * Users will be able to create a review on that venues page if they have checked-in there at least once
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I navigate to a venue's details page
+    * **Then** I should see a button to create a review
+2. **Given** that I am a logged in user
+    * **When** I click on the "Create a Review" button
+    * **Then** I should see a form with fields for a review body and a dropdown allowing me to select a check in to connect this review to
+3. **Given** that I am a logged in user
+    * **When** I submit my review
+    * **Then** I will see it loaded on the venue's details page
 
 ## See All Reviews for a Venue
 ### As a logged in user, I want to be able to see all the reviews for a venue, so that I can better decide whether or not I should go there.
 ### Questions
+
+* Where will a user be able to see all the reviews for a venue?
+    * Users will be able to see all the reviews for a given venue on that venue's detail page
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I am on a venue's details page
+    * **Then** I will be able to see all the reviews written about it
 
 ## Update one of your Reviews for a Venue
 ### As a logged in user, I want to be able to edit one of my reviews for a venue, so that I can share my updated opinion.
 ### Questions
+
+* Where will a user be able to update one of their reviews for a venue?
+    * On the venue's detail page
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I am on a venue's details page
+    * **Then** I will see "Edit your Review" buttons next to my reviews
+2. **Given** that I am a logged in user
+    * **When** I click on an "Edit your Review" button
+    * **Then** I will see a form rendered with the fields based on my previous review
+3. **Given** that I am a logged in user
+    * **When** I submit my edited review
+    * **Then** I will see the venue's details page with my updated review
 
 ## Delete one of your Reviews for a Venue
 ### As a logged in user, I want to be able to delete one of my reviews for a venue, so that I can remove an old opinion.
 ### Questions
+
+* Where will a user be able to delete one of their reviews?
+    * Users will be able to delete one of their reviews either on the venue's details page or their personal profile page
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I am on a venue's details page where I have left a review
+    * **Then** I will see a "Delete your Review" button next to my reviews
+2. **Given** that I am a logged in user
+    * **When** I am on my personal profile page
+    * **Then** I will see a "Delete your Review" button next to my reviews
+3. **Given** that I am a logged in user
+    * **When** I am click on a "Delete your Review" button on any of my reviews
+    * **Then** I should see the same page I was on with a message at the top notifying me that my review has been successfully deleted
+
