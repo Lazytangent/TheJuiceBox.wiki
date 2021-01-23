@@ -56,20 +56,86 @@
 <details open>
 <summary><b>[[Database Schema]]</b></summary>
 
-* [Users]
-* [Drinks]
-* [DrinkReviews]
-* [Venues]
-* [CheckIns]
-* [VenueReviews]
-* [VenuesDrinks]
+* [Users](https://github.com/Lazytangent/TheJuiceBox/wiki/Database-Schema#users)
+* [Drinks](https://github.com/Lazytangent/TheJuiceBox/wiki/Database-Schema#drinks)
+* [DrinkReviews](https://github.com/Lazytangent/TheJuiceBox/wiki/Database-Schema#drinkreviews)
+* [Venues](https://github.com/Lazytangent/TheJuiceBox/wiki/Database-Schema#venues)
+* [CheckIns](https://github.com/Lazytangent/TheJuiceBox/wiki/Database-Schema#checkins)
+* [VenueReviews](https://github.com/Lazytangent/TheJuiceBox/wiki/Database-Schema#venuereviews)
+* [VenuesDrinks](https://github.com/Lazytangent/TheJuiceBox/wiki/Database-Schema#venuesdrinks)
 
 </details>
 
 <details open>
 <summary><b>[[API Documentation]]</b></summary>
+
+<details close>
+<summary><b><a href="https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#session-routes">Session Routes</a></b></summary>
+
+* [`GET /api/session`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#get-apisession)
+* [`POST /api/session`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#post-apisession)
+* [`DELETE /api/session`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#delete-apisession)
+* [`POST /api/users`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#post-apiusers)
+* [`POST /api/demo`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#post-apidemo)
+
+</details>
+
+<details close>
+<summary><b><a href="https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#user-profile-routes">User Profile Routes</a></b></summary>
+
+* [`GET /api/users/:userId`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#get-apiusersuserid)
+
+</details>
+
+<details close>
+<summary><b><a href="https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#drinks-routes">Drinks Routes</a></b></summary>
+
+* [`GET /api/drinks`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#get-apidrinks)
+* [`POST /api/drinks`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#post-apidrinks)
+* [`GET /api/drinks/:drinkId`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#get-apidrinksdrinkid)
+* [`PUT /api/drinks/:drinkId`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#put-apidrinksdrinkid)
+* [`DELETE /api/drinks/:drinkId`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#delete-apidrinksdrinkid)
+
+</details>
+
+<details close>
+<summary><b><a href="https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#drink-review-routes">Drink Review Routes</a></b></summary>
+
+* [`POST /api/drinks/:drinkId/reviews`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#post-apidrinksdrinkidreviews)
+* [`PUT /api/drinks/:drinkId/reviews/:reviewId`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#put-apidrinksdrinkidreviewsreviewid)
+* [`DELETE /api/drinks/:drinkId/reviews/:reviewId`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#delete-apidrinksdrinkidreviewsreviewid)
+
+</details>
+
+<details close>
+<summary><b><a href="https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#bonus-venue-and-venue-review-routes">Bonus: Venue Routes</a></b></summary>
+
+* [`GET /api/venues`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#get-apivenues)
+* [`GET /api/venues/:venueId`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#get-apivenuesvenueid)
+* [`PATCH /api/venues/:venueId`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#patch-apivenuesvenueid)
+* [`POST /api/venues/:venueId/reviews`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#post-apivenuesvenueidreviews)
+* [`POST /api/venues/:venueId/reviews/:reviewId`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#post-apivenuesvenueidreviewsreviewid)
+* [`DELETE /api/venues/:venueId/reviews/:reviewId`](https://github.com/Lazytangent/TheJuiceBox/wiki/API-Documentation#delete-apivenuesvenueidreviewsreviewid)
+
+</details>
+
 </details>
 
 <details open>
 <summary><b>[[Frontend Routes]]</b></summary>
+
+* [`/`](https://github.com/Lazytangent/TheJuiceBox/wiki/Frontend-Routes#)
+* [`/drinks`](https://github.com/Lazytangent/TheJuiceBox/wiki/Frontend-Routes#drinks)
+* [`/drinks/new`](https://github.com/Lazytangent/TheJuiceBox/wiki/Frontend-Routes#drinksnew)
+* [`/drinks/:drinkId`](https://github.com/Lazytangent/TheJuiceBox/wiki/Frontend-Routes#drinksdrinkid)
+* [`/users/:userId`](https://github.com/Lazytangent/TheJuiceBox/wiki/Frontend-Routes#usersuserid)
+
+<details close>
+<summary><b><a href="https://github.com/Lazytangent/TheJuiceBox/wiki/Frontend-Routes#bonus-venues">Bonus: Venues</a></b></summary>
+
+* [`/venues`](https://github.com/Lazytangent/TheJuiceBox/wiki/Frontend-Routes#venues)
+* [`/venues/:venueId`](https://github.com/Lazytangent/TheJuiceBox/wiki/Frontend-Routes#venuesvenueid)
+
+</details>
+
 </details>
