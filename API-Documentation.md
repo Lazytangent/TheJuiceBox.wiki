@@ -24,6 +24,12 @@ Returns the user object if the credentials sent met the requirements and the ser
 
 Returns the demo user object
 
+## User Profile Routes
+
+### `GET /api/users/:userId`
+
+Returns the safe user object for the specified user
+
 ## Drinks Routes
 
 ### `GET /api/drinks`
