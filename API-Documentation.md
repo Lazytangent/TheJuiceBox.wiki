@@ -61,3 +61,27 @@ Returns the updated review object if it passes validation
 Returns a message of `'success'` if the review was deleted successfully
 
 ## Bonus: Venue and Venue Review Routes
+
+### `GET /api/venues`
+
+Returns all the venues in an array of venue objects
+
+### `GET /api/venues/:venueId`
+
+Returns the venue object matching the specified id along with related reviews, else a message of `'Venue not found'`
+
+### `PATCH /api/venues/:venueId`
+
+Returns the Check In object with the current timestamp
+
+### `POST /api/venues/:venueId/reviews`
+
+Returns the new review object
+
+### `POST /api/venues/:venueId/reviews/:reviewId`
+
+Returns the updated review object
+
+### `DELETE /api/venues/:venueId/reviews/:reviewId`
+
+Returns a message of `'success'` upon successful deletion of the review
