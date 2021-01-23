@@ -179,11 +179,34 @@
 ### Acceptance Criteria
 
 1. **Given** that I am a logged in user and the creator of a drink
+    * **When** I navigate to the drink's details page
+    * **Then** I will see the option to edit it
+2. **Given** that I am a logged in user and the creator of a drink
+    * **When** I click on the edit button on the drink's detail page
+    * **Then** I will see a form with the name and description fields filled in with the old data
+3. **Given** that I am a logged in user and the creator of a drink
+    * **When** I submit the edit form for one of my drinks
+    * **Then** I will see the updated drink's detail page
+4. **Given** that I am a logged in user and not the creator of a drink
+    * **When** I navigate to the drink's detail page
+    * **Then** I will not see the option to edit it
 
 ## Create a Review for a Drink
 ### As a logged in user, I want to be able to create a review for a drink, so that I can share my opinions about the drink.
 ### Questions
+
+* How will a logged in user create a review for a drink?
+    * On the `/drink/:drinkId` page that corresponds to that drink, there will be a review section with a button that will render a form for users to leave reviews.
+
 ### Acceptance Criteria
+
+1. **Given** that I am a logged in user
+    * **When** I navigate to a drink's detail page
+    * **Then** I will see a button "Add a Review"
+2. **Given** that I am a logged in user
+    * **When** I click the "Add a Review" button on a drink's detail page
+    * **Then** I will see an input field that lets me type out my review and a button to submit my review
+3. **Given
 
 ## See all Reviews for a Drink
 ### As a logged in user, I want to be able to see all the reviews for a drink, so that I can know what others think about it.
