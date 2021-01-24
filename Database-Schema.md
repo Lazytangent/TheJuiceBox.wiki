@@ -24,6 +24,7 @@ Column Name | Data Type | Details
 `name` | string | not null
 `description` | text | not null
 `creatorId` | integer | not null, foreign key
+`imageUrl` | string | nullable
 
 * `creatorId` references `Users` table
 * Sequelize `belongsTo` `User` association
@@ -49,6 +50,7 @@ Column Name | Data Type | Details
 `id` | integer | not null, primary key
 `name` | string | not null
 `location` | string | not null
+`imageUrl` | string | nullable
 
 * Sequelize `belongsToMany` `Users` through `CheckIns` association
 * Sequelize `belongsToMany` `Drinks` through `VenuesDrinks` association
