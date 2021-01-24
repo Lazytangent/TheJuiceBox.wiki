@@ -1,6 +1,6 @@
 Schema for PostgreSQL using Sequelize ORM
 
-![Schema Image](./JuiceBoxSchema-Pass2.png)
+![Schema Image](./JuiceBoxSchema-Pass3.png)
 
 ## `Users`
 
@@ -38,7 +38,8 @@ Column Name | Data Type | Details
 `id` | integer | not null, primary key
 `userId` | integer | not null, foreign key
 `drinkId` | integer | not null, foreign key
-`review` | text | not null
+`review` | text | nullable
+`isCreator` | boolean | not null
 
 * `userId` references `Users` table
 * `drinkId` references `Drinks` table
@@ -63,19 +64,10 @@ Column Name | Data Type | Details
 `userId` | integer | not null, foreign key
 `venueId` | integer | not null, foreign key
 `timestamp` | timestamp | not null
+`review` | text | nullable
 
 * `userId` references `Users` table
 * `venueId` references `Venues` table
-
-## `VenueReviews`
-
-Column Name | Data Type | Details
------------ | --------- | -------
-`id` | integer | not null, primary key
-`checkInId` | integer | not null, foreign key
-`review` | text | not null
-
-* `checkInId` references `CheckIns` table
 
 ## `VenuesDrinks`
 
