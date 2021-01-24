@@ -23,11 +23,8 @@ Column Name | Data Type | Details
 `id` | integer | not null, primary key
 `name` | string | not null
 `description` | text | not null
-`creatorId` | integer | not null, foreign key
 `imageUrl` | string | nullable
 
-* `creatorId` references `Users` table
-* Sequelize `belongsTo` `User` association
 * Sequelize `belongsToMany` `Users` through `DrinkReviews` association
 * Sequelize `belongsToMany` `Venues` through `VenuesDrinks` association
 
