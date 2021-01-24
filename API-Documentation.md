@@ -20,7 +20,7 @@ Returns a message of `'success'` upon clearing the authentication token.
 
 Returns the user object if the credentials sent met the requirements and the server was able to create the new account.
 
-### `POST /api/demo`
+### `POST /api/session/demo`
 
 Returns the demo user object
 
