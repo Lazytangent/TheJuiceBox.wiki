@@ -1,6 +1,6 @@
 Schema for PostgreSQL using Sequelize ORM
 
-![Schema Image](./JuiceBoxSchema-Pass1.png)
+![Schema Image](./JuiceBoxSchema-Pass2.png)
 
 ## `Users`
 
