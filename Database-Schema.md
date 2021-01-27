@@ -1,6 +1,6 @@
 Schema for PostgreSQL using Sequelize ORM
 
-![Schema Image](./JuiceBoxSchema-Pass4.png)
+![Schema Image](./JuiceBoxSchema-Pass5.png)
 
 ## `Users`
 
@@ -24,7 +24,9 @@ Column Name | Data Type | Details
 `name` | string | not null
 `description` | text | not null
 `imageUrl` | string | nullable
+`creatorId` | integer | not null, foreign key
 
+* Sequelize `belongsTo` `User`
 * Sequelize `belongsToMany` `Users` through `DrinkReviews` association
 * Sequelize `belongsToMany` `Venues` through `VenuesDrinks` association
 
