@@ -1,6 +1,8 @@
 Welcome to the TheJuiceBox wiki!
 
-![Logo](./Logo1.png)
+<p align="center">
+    <img src="./Logo1.png" alt="Logo" />
+</p>
 
 ## What is The Juice Box?
 
