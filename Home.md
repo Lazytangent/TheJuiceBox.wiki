@@ -1,5 +1,7 @@
 Welcome to the TheJuiceBox wiki!
 
+![Logo](./Logo1.png)
+
 ## What is The Juice Box?
 
 The Juice Box is an application where users can find drinks, make drinks, and review drinks from other users.
